@@ -44,5 +44,8 @@
     "typescript-eslint": "^8.41.0",
     "@typescript-eslint/eslint-plugin": "^8.41.0",
     "typescript": "^5.9.2"
+  },
+  "overrides": {
+    "undici": "^6.29.2"
   }
 }

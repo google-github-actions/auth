@@ -91,7 +91,6 @@ export class IAMCredentialsClient extends Client {
     logger.debug(`Built request`, {
       method: `POST`,
       path: pth,
-      headers: headers,
       body: body,
     });
 
@@ -132,8 +131,6 @@ export class IAMCredentialsClient extends Client {
     logger.debug(`Built request`, {
       method: `POST`,
       path: pth,
-      headers: headers,
-      body: body.toString(),
     });
 
     try {
@@ -182,7 +179,6 @@ export class IAMCredentialsClient extends Client {
     logger.debug(`Built request`, {
       method: `POST`,
       path: pth,
-      headers: headers,
       body: body,
     });
 

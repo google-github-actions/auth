@@ -287,6 +287,7 @@ export async function run(logger: Logger) {
             accessTokenLifetime,
           );
           const signedJWT = await client.signJWT(unsignedJWT);
+          setSecret(signedJWT);
           accessToken =
             await iamCredentialsClient.generateDomainWideDelegationAccessToken(signedJWT);
         } else {
